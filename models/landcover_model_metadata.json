@@ -1,0 +1,42 @@
+{
+  "model": "CatBoost",
+  "features": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "swir16",
+    "swir22",
+    "NDVI",
+    "NDWI",
+    "MNDWI",
+    "NDBI"
+  ],
+  "classes": {
+    "1": "Vegetation",
+    "2": "Built-up",
+    "3": "Bare / sparse",
+    "4": "Water"
+  },
+  "selection_metric": "mean macro F1 on buffered spatial CV",
+  "block_m": 500,
+  "buffer_m": 100.0,
+  "n_splits": 5,
+  "seed": 42,
+  "n_training_samples": 12000,
+  "model_parameters": {
+    "iterations": 300,
+    "learning_rate": 0.1,
+    "depth": 6,
+    "loss_function": "MultiClass",
+    "thread_count": 4,
+    "random_seed": 42,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "sklearn_version": "1.9.0",
+  "catboost_version": "1.2.10",
+  "reference": "ESA WorldCover 2021 weak labels, no independent ground truth",
+  "input_crs": "EPSG:32643",
+  "selection_caveat": "same CV used for model selection, not held-out independent evaluation"
+}
