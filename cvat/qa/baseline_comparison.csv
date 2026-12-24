@@ -1,0 +1,4 @@
+method,majority_class,baseline_accuracy,catboost_accuracy,improvement_pp
+All reference pixels,Water,0.8774303935293203,0.9340488411883652,5.661844765904489
+No direct overlap,Water,0.8879432624113475,0.9382190701339638,5.027580772261631
+Buffered 100 m,Water,0.9876144318793754,0.9876144318793754,0.0
