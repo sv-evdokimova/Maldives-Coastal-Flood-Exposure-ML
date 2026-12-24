@@ -1,0 +1,74 @@
+{
+    "tile_01": {
+        "crs": "EPSG:32643",
+        "transform": [
+            10.0,
+            0.0,
+            335240.0,
+            0.0,
+            -10.0,
+            468560.0
+        ],
+        "width": 512,
+        "height": 512,
+        "center": [
+            337800,
+            466000
+        ],
+        "source": "sentinel2_reflectance.tif"
+    },
+    "tile_02": {
+        "crs": "EPSG:32643",
+        "transform": [
+            10.0,
+            0.0,
+            331140.0,
+            0.0,
+            -10.0,
+            464160.0
+        ],
+        "width": 512,
+        "height": 512,
+        "center": [
+            333700,
+            461600
+        ],
+        "source": "sentinel2_reflectance.tif"
+    },
+    "tile_03": {
+        "crs": "EPSG:32643",
+        "transform": [
+            10.0,
+            0.0,
+            329140.0,
+            0.0,
+            -10.0,
+            472560.0
+        ],
+        "width": 512,
+        "height": 512,
+        "center": [
+            331700,
+            470000
+        ],
+        "source": "sentinel2_reflectance.tif"
+    },
+    "tile_04": {
+        "crs": "EPSG:32643",
+        "transform": [
+            10.0,
+            0.0,
+            335440.0,
+            0.0,
+            -10.0,
+            474060.0
+        ],
+        "width": 512,
+        "height": 512,
+        "center": [
+            338000,
+            471500
+        ],
+        "source": "sentinel2_reflectance.tif"
+    }
+}

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2854433</id>
+      <name>Maldives – Sentinel-2 Land Cover Segmentation</name>
+      <size>4</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-23 10:22:21.242293+00:00</created>
+      <updated>2026-12-23 10:47:01.352991+00:00</updated>
+      <subset>Test</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>3</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4849161</id>
+          <start>0</start>
+          <stop>3</stop>
+          <url>https://app.cvat.ai/api/tasks/2854433/dataset/export/api/jobs/4856485</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>ses01</username>
+        <email>evdokimses@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>Water</name>
+          <color>#2563eb</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#16a34a</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Built_App</name>
+          <color>#dc2626</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bare / sparse</name>
+          <color>#d4a34c</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-23 10:47:57.990672+00:00</dumped>
+  </meta>
+  <image id="0" name="tile_01.png" width="512" height="512">
+    <polygon label="Water" source="manual" occluded="0" points="423.44,277.51;455.54,276.61;455.09,323.63;424.80,323.17" z_order="0">
+    </polygon>
+    <polygon label="Water" source="manual" occluded="0" points="60.88,236.83;89.81,235.92;90.72,272.09;61.83,271.64" z_order="0">
+    </polygon>
+    <polygon label="Water" source="manual" occluded="0" points="436.15,126.97;462.32,126.52;461.87,159.97;435.69,159.52" z_order="0">
+    </polygon>
+    <polygon label="Water" source="manual" occluded="0" points="77.31,168.08;92.21,167.28;91.21,187.18;77.41,186.98" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="252.97,232.92;255.37,232.92;254.97,235.22;252.97,235.32" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="183.71,336.63;184.11,322.33;186.11,322.43;186.21,336.73" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="329.43,58.09;329.53,55.59;332.73,55.69;332.63,58.09" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="41.68,122.68;41.88,121.18;43.68,121.38;43.68,122.78" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="176.30,309.47;176.30,279.62;183.70,279.51;183.82,309.47" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="300.93,283.61;302.43,280.21;306.63,280.71;306.03,284.41" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="294.48,306.50;295.88,301.50;300.28,302.40;299.08,307.50" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="383.29,2.06;382.93,8.15;391.54,8.51;392.07,2.42" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="330.91,73.89;334.51,73.79;334.41,78.29;330.81,78.19" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="351.71,114.27;351.81,118.17;355.91,117.87;355.61,113.87" z_order="0">
+    </polygon>
+  </image>
+  <image id="1" name="tile_02.png" width="512" height="512">
+    <polygon label="Water" source="manual" occluded="0" points="189.24,201.31;200.17,202.03;199.27,214.22;189.41,213.14" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="379.21,267.62;379.92,259.20;385.66,259.56;385.30,267.80" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="264.87,307.05;261.28,310.82;257.34,308.85;248.20,298.27;256.26,296.12;257.70,293.07;260.74,293.61;258.95,300.42;264.33,303.83" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="349.97,301.03;355.87,300.80;354.60,306.70;350.09,306.58" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="350.96,299.91;350.96,293.91;356.06,293.81;356.16,299.81" z_order="0">
+    </polygon>
+    <polygon label="Built_App" source="manual" occluded="0" points="316.58,295.19;316.48,291.29;323.48,291.09;323.58,295.19" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="315.35,209.35;314.75,207.45;330.05,200.95;330.45,202.75" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="258.60,324.32;260.10,319.00;265.08,322.81" z_order="0">
+    </polygon>
+  </image>
+  <image id="2" name="tile_03.png" width="512" height="512">
+    <polygon label="Water" source="manual" occluded="0" points="318.67,443.39;332.37,443.09;331.47,454.09;319.17,453.59" z_order="0">
+    </polygon>
+    <polygon label="Water" source="manual" occluded="0" points="419.17,443.79;430.78,443.79;430.47,455.09;418.67,454.59" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="369.58,497.29;367.37,494.59;369.37,492.09;371.97,495.69" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="393.10,479.91;390.71,483.31;390.30,481.71;384.50,481.91;385.10,487.41;382.71,487.21;382.30,482.91;385.10,479.31" z_order="0">
+    </polygon>
+  </image>
+  <image id="3" name="tile_04.png" width="512" height="512">
+    <polygon label="Water" source="manual" occluded="0" points="85.67,108.03;117.06,107.17;116.63,140.71;86.53,141.14" z_order="0">
+    </polygon>
+    <polygon label="Water" source="manual" occluded="0" points="386.66,277.44;386.66,248.21;407.73,247.78;408.16,276.15" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="318.47,406.30;318.47,404.20;320.87,404.10;320.97,406.40" z_order="0">
+    </polygon>
+    <polygon label="Vegetation" source="manual" occluded="0" points="266.48,331.65;266.48,330.05;268.48,329.95;268.48,331.55" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="328.90,411.12;330.90,408.82;331.30,411.32" z_order="0">
+    </polygon>
+    <polygon label="Bare / sparse" source="manual" occluded="0" points="256.75,325.17;255.85,324.57;257.15,323.17;258.05,324.27" z_order="0">
+    </polygon>
+  </image>
+</annotations>
