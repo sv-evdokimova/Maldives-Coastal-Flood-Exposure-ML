@@ -1,6 +1,7 @@
-# Maldives Geospatial ML — v0.1.0
+# Maldives-Coastal-Flood-Exposure-ML
+## About
 
-Independent portfolio research, not a UNDRR contract or validated catastrophe model.
+Earth Observation and Geospatial Machine Learning for coastal flood exposure screening in Greater Malé, Maldives. Sentinel-2, CatBoost, spatial validation and uncertainty analysis.
 
 ## Research question
 Can Sentinel-2 spectral data support reproducible land-cover classification around Malé and Hulhumalé, and later help screen infrastructure exposure? Stage 1 is real-scene discovery, quality check and harmonized input preparation; there is no trained model or accuracy claim yet.
@@ -44,3 +45,20 @@ Satellite bands: Blue, Green, Red, NIR (10 m); SWIR1, SWIR2 (20 m). Nearest resa
 
 ## Tests
 `python -m unittest discover -s tests -v` (tests catalog sorting and filtering on synthetic fixture only; not evidence of real imagery). 
+
+ ## Repository structure
+
+├── aldives-Coastal-Flood-Exposure-ML/
+├── data/
+├── models/
+├── notebooks/
+├── outputs/
+├── src/
+├── tests/
+├── figures/
+├── reports/
+│   └── Greater_Male_Coastal_Exposure_Report.pdf
+├── .gitignore
+├── requirements.txt
+└── README.md
+

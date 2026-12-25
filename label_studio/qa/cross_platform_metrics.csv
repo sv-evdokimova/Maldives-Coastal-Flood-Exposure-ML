@@ -1,0 +1,2 @@
+common_pixels,pixel_agreement,balanced_agreement,macro_f1,mean_iou,cohens_kappa,coverage_iou
+276,0.9891304347826086,0.75,0.7402597402597403,0.73125,0.9818413088293346,0.0134765625

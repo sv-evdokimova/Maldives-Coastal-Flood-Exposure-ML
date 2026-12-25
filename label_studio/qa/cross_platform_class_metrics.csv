@@ -1,0 +1,5 @@
+class,TP,FP,FN,precision,recall,f1,iou,support
+Water,143,0,0,1.0,1.0,1.0,1.0,143
+Vegetation,93,0,0,1.0,1.0,1.0,1.0,93
+Built-up,37,3,0,0.925,1.0,0.961038961038961,0.925,37
+Bare / sparse,0,0,3,,0.0,0.0,0.0,3

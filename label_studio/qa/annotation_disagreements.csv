@@ -1,0 +1,4 @@
+tile,pixel_x,pixel_y,cvat_class,ls_class
+tile_04,330,409,Bare / sparse,Built-up
+tile_04,329,410,Bare / sparse,Built-up
+tile_04,330,410,Bare / sparse,Built-up

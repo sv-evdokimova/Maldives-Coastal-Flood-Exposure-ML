@@ -1,0 +1,8 @@
+QA check,Count
+Total polygons,46
+Invalid geometry,0
+Empty geometry,0
+Out of bounds,0
+Unknown class,0
+Small polygons (<9 px²),6
+Passed QA,46
